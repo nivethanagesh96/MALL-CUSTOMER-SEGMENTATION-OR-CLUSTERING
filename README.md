@@ -1,0 +1,1 @@
+This project uses unsupervised learning to segment mall customers based on their behavior. K-Means clustering with the Elbow method is applied. K-Means and PCA both are used for dimensionality reduction and visualization.
